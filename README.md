@@ -25,7 +25,7 @@
 
 I am a Research Associate at the **Spatial and Language Technologies Lab** at **Carnegie Mellon University**. My research focuses on **Human-AI Collaboration**, **Multi-Agent Systems**, **Social Intelligence in AI**, and **LLM Evaluation**. As language models evolve from conversational chatbots into autonomous agents, effective collaboration requires far more than task completion—it demands understanding the unstated dynamics of interaction, inferring partner intent and beliefs, and navigating complex social environments. In this pursuit, I also investigate **Computational Humor** (generation, detection, and evaluation) as a vital element of natural human-AI interaction, developing cognitively grounded methods that make interactive agentic systems more robust, aligned, and trustworthy.
 
-I build research frameworks and benchmarks for studying these problems in LLMs. I am the creator of **[HumorGen](https://humorgen.pages.dev/)**, a framework for cognitively grounded humor generation with **[1,000+ model downloads on Hugging Face](https://huggingface.co/collections/Jayi2424/humorgen)**, **[HumorRank](https://humorrank-leaderboard.pages.dev/)**, and **[SIDE-Bench](https://edwardajayi.github.io/assets/papers/SIDEBench.pdf)**, a benchmark for evaluating social interaction and conversational behavior in multi-agent systems. More broadly, I develop reusable methods for LLM evaluation, social intelligence, reasoning, and understanding language model behavior.
+I build research frameworks and benchmarks for studying these problems in LLMs. I am the creator of **[HumorGen](https://humorgen.pages.dev/)**, a framework for cognitively grounded humor generation with **[1,700+ model downloads on Hugging Face](https://huggingface.co/collections/Jayi2424/humorgen)**, **[HumorRank](https://humorrank-leaderboard.pages.dev/)**, and **[SIDE-Bench](https://edwardajayi.github.io/assets/papers/SIDEBench.pdf)**, a benchmark for evaluating social interaction and conversational behavior in multi-agent systems. More broadly, I develop reusable methods for LLM evaluation, social intelligence, reasoning, and understanding language model behavior.
 
 I hold an **MSc in Engineering Artificial Intelligence from Carnegie Mellon University (CMU '26)**, completed as a **[Mastercard Foundation Scholar](https://mastercardfdn.org/)** — a fully funded, merit-based scholarship awarded to future African leaders in science and technology.
 
@@ -64,7 +64,7 @@ I hold an **MSc in Engineering Artificial Intelligence from Carnegie Mellon Univ
 ![Open Weights](https://img.shields.io/badge/14_models-Apache--2.0-10B981?style=flat-square)
 [![Paper](https://img.shields.io/badge/Paper-ACL_Anthology-red?style=flat-square&logo=adobeacrobatreader&logoColor=white)](https://aclanthology.org/2026.emnlp-main.808.pdf)
 
-> Open-weight ecosystem for computational humor using Cognitive Synergy persona distillation across English, French, and Spanish. Surpassed **1,000+ model downloads on Hugging Face**. Full paper published at **EMNLP 2026 (Main Conference)** ([Paper](https://aclanthology.org/2026.emnlp-main.808.pdf)).
+> Open-weight ecosystem for computational humor using Cognitive Synergy persona distillation across English, French, and Spanish. Surpassed **1,700+ model downloads on Hugging Face**. Full paper published at **EMNLP 2026 (Main Conference)** ([Paper](https://aclanthology.org/2026.emnlp-main.808.pdf)).
 
 ---
 
