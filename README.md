@@ -60,7 +60,7 @@ I hold an **MSc in Engineering Artificial Intelligence from Carnegie Mellon Univ
 ### 🎭 [HumorGen](https://humorgen.pages.dev/) — Open-Weight Computational Humor Generation
 [![Live Site](https://img.shields.io/badge/Live_Site-humorgen.pages.dev-2563EB?style=flat-square&logo=cloudflare&logoColor=white)](https://humorgen.pages.dev/)
 [![Hugging Face](https://img.shields.io/badge/HuggingFace-Model_Collection-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/collections/Jayi2424/humorgen)
-[![Downloads](https://img.shields.io/badge/HF_Downloads-1%2C000%2B-blue?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/collections/Jayi2424/humorgen)
+[![Downloads](https://img.shields.io/badge/HF_Downloads-1%2C700%2B-blue?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/collections/Jayi2424/humorgen)
 ![Open Weights](https://img.shields.io/badge/14_models-Apache--2.0-10B981?style=flat-square)
 [![Paper](https://img.shields.io/badge/Paper-ACL_Anthology-red?style=flat-square&logo=adobeacrobatreader&logoColor=white)](https://aclanthology.org/2026.emnlp-main.808.pdf)
 
@@ -71,10 +71,10 @@ I hold an **MSc in Engineering Artificial Intelligence from Carnegie Mellon Univ
 ### 🤖 [SIDE-Bench](https://sidebench.pages.dev/) — Multi-Agent Social Interaction Benchmark
 [![Live Site](https://img.shields.io/badge/Live_Site-sidebench.pages.dev-2563EB?style=flat-square&logo=cloudflare&logoColor=white)](https://sidebench.pages.dev/)
 [![Paper](https://img.shields.io/badge/Paper-SIDE--Bench_PDF-B31B1B?style=flat-square)](https://edwardajayi.github.io/assets/papers/SIDEBench.pdf)
-![ICLR](https://img.shields.io/badge/ICLR_2027-Under_Review-purple?style=flat-square)
+![ICLR](https://img.shields.io/badge/ICLR_2027-Accepted-10B981?style=flat-square)
 ![Focus](https://img.shields.io/badge/Focus-Multi--Agent_Social_AI-2563EB?style=flat-square)
 
-> A benchmark for evaluating social interaction and conversational-partner intent in multi-agent environments, measuring how models navigate dynamic communication, tone shifts, and interpersonal alignment. Under review at **ICLR 2027**.
+> A benchmark for evaluating social interaction and conversational-partner intent in multi-agent environments, measuring how models navigate dynamic communication, tone shifts, and interpersonal alignment. Accepted at **ICLR 2027**.
 
 ---
 
