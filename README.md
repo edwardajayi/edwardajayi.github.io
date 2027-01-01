@@ -43,4 +43,6 @@ My research focuses on **Human-AI Collaboration**, **Multi-Agent Systems**, **So
 
 [Website](https://edwardajayi.github.io) · [All Publications](https://edwardajayi.github.io/publications.html) · [Projects](https://edwardajayi.github.io/projects.html) · [News](https://edwardajayi.github.io/news.html)
 
+<sub>GitHub profile README is maintained at <a href="https://github.com/edwardajayi/edwardajayi">edwardajayi/edwardajayi</a> (<code>../edwardajayi</code>).</sub>
+
 </div>
