@@ -25,7 +25,7 @@
 
 I am a Research Associate at the **Spatial and Language Technologies Lab** at **Carnegie Mellon University**, where I completed my MSc in Engineering Artificial Intelligence ('26) as a **[Mastercard Foundation Scholar](https://mastercardfdn.org/)**.
 
-My research focuses on **Human-AI Collaboration**, **Multi-Agent Systems**, **Social Intelligence in AI**, **LLM Evaluation**, and **Computational Humor**—building benchmarks, open-weight models, and evaluation frameworks for more socially aware, collaborative language models.
+My research focuses on **Human-AI Collaboration**, **Multi-Agent Systems**, **Social Intelligence in AI**, **LLM Evaluation**, and **Computational Humor**. I am the creator of **[HumorGen](https://humorgen.pages.dev/)** (**2,000+ model downloads** on [Hugging Face](https://huggingface.co/collections/Jayi2424/humorgen)), **[HumorRank](https://humorrank-leaderboard.pages.dev/)**, and **[SIDE-Bench](https://sidebench.pages.dev/)** (*ICLR 2027*)—building benchmarks, open-weight models, and evaluation frameworks for more socially aware, collaborative language models.
 
 ---
 
